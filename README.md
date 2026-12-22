@@ -31,8 +31,18 @@
 - Frontend & Backend Development
 - Learning New Technologies
   
-### 📝 My Blog
+### 📝 My Blogs
 
 <a href="https://codewithnishu.blogspot.com/" target="_blank">
   Visit Code With Nishu 🌸
+</a>
+<br>
+
+<a href="https://nishun2.blogspot.com/" target="_blank">
+  Visit Japanese Note Nishu <img src="https://flagcdn.com/16x12/jp.png" alt="Japan Flag">
+</a>
+<br>
+
+<a href="https://nishucomptia.blogspot.com/" target="_blank">
+  Visit CompTIA A+ Sinhala 💻
 </a>
