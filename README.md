@@ -7,9 +7,9 @@
 <h4> Here's a little more about me 😸 </h4>
 
 ```diff
-- 🔭 I’m a SL girl working in Japan
-+ 😄 Pronouns: "she" | "her"
-! 🎵 Love to sing songs
++ 💻 Software Developer
+! 🌱 Continuously Learning & Improving
++ 🚀 Interested in Building Web Applications
 ```
 
 <h3>💻 Technologies & Tools</h3>
